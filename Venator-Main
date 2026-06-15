@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css?family=Iceberg">
+    <style>
+      body {
+        font-family: 'Iceberg', serif;
+        font-size: 48px;
+      }
+    </style>
+  </head>
+
+  <body 
+    style="background-color: #820c0c"
+    style="font-family:>
+
+  <h1> 
+      style="padding: 4px; margin: 4px; background-color: #000; color: #fff">Venator-OS 
+      <b> Welcome Admiral to Venator-OS! </b> 
+  </h1>
+  <h2>Introduction</h2>
+  <p> Hello World! This operating system (OS) is themed around my favorite ship in Star Wars; the Venator Class Star Destroyer. Enjoy! </P>
+
+  <img src="./Venator.png" Object-fit: cover />
+  <a href="https://workshops.hackclub.com/orpheus/"label</a>
+
+//Want to add app for Armada Fleet Index
+
+
+  
+  </body>
+
+</html>
